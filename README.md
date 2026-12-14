@@ -6,7 +6,7 @@
 
 One funny line about daily life with AI assistants (140 characters at most):
 
-> I texted my wife 'we need to talk'; my assistant booked a restaurant, a babysitter, and a taxi.
+> I texted my wife 'we need to talk'; my assistant booked a table for two, a babysitter, and a taxi home alone.
 
 ## Run it
 

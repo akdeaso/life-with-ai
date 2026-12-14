@@ -19,7 +19,7 @@ import os
 
 TEXT = (
     "I texted my wife 'we need to talk'; my assistant booked a "
-    "restaurant, a babysitter, and a taxi."
+    "table for two, a babysitter, and a taxi home alone."
 )
 
 MAX_CHARS = 140
